@@ -1,0 +1,5 @@
+1. Shine Smart Website
+2. 
+a.) Confusion about the latest version.
+b.) Unclear naming conventions.
+c.) No version control after closing the code editor.  
